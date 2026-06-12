@@ -1,0 +1,8 @@
+name: Test Form
+description: Test
+title: "Test:"
+body:
+  - type: input
+    id: sample
+    attributes:
+      label: Sample
